@@ -1,0 +1,14 @@
+services:
+  hms-app:
+    build: .
+    container_name: hospital-management-system
+    # Enable interactive terminal for console-based input
+    stdin_open: true
+    tty: true
+    # Optional: pin DB folder inside the container (must match volumes:right-hand path).
+    # Default is relative "data" → /app/data when WORKDIR is /app (see Dockerfile).
+    # environment:
+    #   - HMS_DATA_DIR=/app/data
+    # Mount host ./data to container DB folder — aligned with HMS_DATA_DIR=/app/data or default
+    volumes:
+      - ./data:/app/data

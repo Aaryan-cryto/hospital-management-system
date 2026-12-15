@@ -1,0 +1,24 @@
+# ── Compiled classes ─────────────────────────────────────────────────
+target/
+
+# ── IDE files ────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+
+# ── OS files ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── SQLite database file (persisted via Docker volume, not committed) ─
+data/hospital.db
+
+# ── Maven wrapper (optional) ────────────────────────────────────────
+.mvn/
+
+# ── Logs ─────────────────────────────────────────────────────────────
+*.log
